@@ -1,5 +1,9 @@
 # blood-toast
 
+> [!IMPORTANT]
+> This moved to [blood-kin](https://github.com/eliottwantz/blood-kin/tree/main/toast), as its package `toast`, with the
+> same code. This repository is only here for apps that still get a tag from it.
+
 Toasts for macOS apps written in Blood: small messages in a bottom corner of the window, with a sign, buttons and a ✕.
 
 ![An update to download, above a review that's being sent](docs/toasts.png)
